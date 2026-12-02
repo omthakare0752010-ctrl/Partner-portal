@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partner Portal</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#10131c;
+ color:white;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+}
+.container{
+ width:100%;
+ max-width:420px;
+ background:#1c2230;
+ padding:32px;
+ border-radius:18px;
+ box-shadow:0 12px 40px #0006;
+}
+.logo{
+ font-size:30px;
+ font-weight:900;
+ text-align:center;
+ letter-spacing:3px;
+ margin-bottom:8px;
+}
+.subtitle{
+ text-align:center;
+ color:#aeb7c8;
+ margin-bottom:28px;
+}
+h2{font-size:23px;margin-bottom:8px}
+p{color:#aeb7c8;font-size:14px}
+label{display:block;margin:18px 0 8px}
+input,select{
+ width:100%;
+ padding:14px;
+ border-radius:9px;
+ border:1px solid #39445a;
+ background:#111723;
+ color:white;
+ font-size:15px;
+}
+button{
+ width:100%;
+ padding:15px;
+ margin-top:24px;
+ border:0;
+ border-radius:9px;
+ background:#35c98b;
+ color:#10131c;
+ font-size:16px;
+ font-weight:bold;
+}
+.note{
+ text-align:center;
+ font-size:12px;
+ margin-top:24px;
+ color:#8f9aaf;
+}
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="logo">PARTNER PORTAL</div>
+ <div class="subtitle">Business Management Platform</div>
+
+ <h2>Welcome Back</h2>
+ <p>Sign in to access your partner account.</p>
+
+ <form id="loginForm">
+  <label>Account Type</label>
+  <select id="role">
+   <option value="dealer">Dealer / Partner</option>
+   <option value="admin">Administrator</option>
+  </select>
+
+  <label>Email Address</label>
+  <input type="email" id="email" placeholder="Enter your email" required>
+
+  <label>Password</label>
+  <input type="password" id="password" placeholder="Enter your password" required>
+
+  <button type="submit">Sign In</button>
+ </form>
+
+ <div class="note">Secure Partner Access · Demo Project</div>
+</div>
+<script>
+document.getElementById("loginForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("Login system will be connected to Supabase in the next step.");
+});
+</script>
+</body>
+    </html>
